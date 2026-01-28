@@ -1,0 +1,175 @@
+:root {
+  --bg: #f4f6f8;
+  --text: #111827;
+  --card: #ffffff;
+  --primary: #4f46e5;
+  --income: #22c55e;
+  --expense: #ef4444;
+  --radius: 16px;
+}
+
+.dark {
+  --bg: #0f172a;
+  --text: #f8fafc;
+  --card: #1e293b;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  padding: 12px;
+}
+
+/* App container */
+.container {
+  max-width: 420px;
+  margin: auto;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.subtitle {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+#themeToggle {
+  background: var(--card);
+  border: none;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  font-size: 18px;
+}
+
+/* Cards */
+.balance,
+.summary div,
+form,
+li {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+/* Balance */
+.balance {
+  text-align: center;
+}
+
+.balance p {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 6px 0 0;
+}
+
+/* Summary */
+.summary {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.summary h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.income p {
+  color: var(--income);
+  font-weight: 600;
+}
+
+.expense p {
+  color: var(--expense);
+  font-weight: 600;
+}
+
+/* Form */
+form {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+form input,
+form select {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+form button {
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Transactions */
+h3 {
+  margin-top: 18px;
+  font-size: 16px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.plus {
+  border-left: 5px solid var(--income);
+}
+
+li.minus {
+  border-left: 5px solid var(--expense);
+}
+
+.delete-btn {
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  color: var(--expense);
+}
+
+/* Chart */
+canvas {
+  margin-top: 20px;
+}
+
+/* Desktop enhancement */
+@media (min-width: 768px) {
+  body {
+    padding: 30px;
+  }
+}

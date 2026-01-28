@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <META name="viewport"
+  content="width=device-width, initial-scale=1.0">
+  <title>UniSpend - Smart Expenses Tracker</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>UniSpend</h1>
+      <button id="themeToggle">🌙</button>
+    </header>
+
+    <div class="balance">
+      <h2>Total Balance</h2>
+      <p id="balance">₹0</p>
+    </div>
+
+    <div class="summary">
+      <div class="income">
+        <h3>Income</h3>
+        <p id="income">₹0</p>
+      </div>
+      <div class="expense">
+        <h3>Expense</h3>
+        <p id="expense">₹0</p>
+      </div>
+    </div>
+
+    <form id="form">
+      <input type="text" id="text" placeholder="Description" required>
+      <input type="number" id="amount" placeholder="Amount" required>
+
+      <select id="category">
+        <option value="Food">Food</option>
+        <option value="Transport">Transport</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Bills">Bills</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <button>Add Transaction</button>
+    </form>
+
+    <h3>Transactions</h3>
+    <ul id="list"></ul>
+
+    <canvas id="chart"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
